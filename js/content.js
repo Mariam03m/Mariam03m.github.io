@@ -201,6 +201,8 @@ window.SITE = {
       id: "vatreena",
       status: "Initiative",
       icon: "users",
+      image: "assets/vatreena-initiative-thumbnail.svg",
+      imageAlt: "Colorful artwork representing Vatreena's student arts, events, and workshops initiative",
       title: "Vatreena",
       subtitle: "Founder · Student creative initiative",
       description:
@@ -249,6 +251,8 @@ window.SITE = {
           text: "A Streamlit web app that classifies plant leaf images into 39 disease classes using a fine-tuned VGG16 model.",
           tech: ["Python", "TensorFlow", "VGG16", "Streamlit"],
           github: "https://github.com/Mariam03m/plant_Disease_detection",
+          image: "assets/plant-disease-thumbnail.svg",
+          imageAlt: "Illustrated plant leaf with a disease detection scan",
         },
       ],
     },
@@ -256,6 +260,8 @@ window.SITE = {
       id: "web-ai",
       status: "In progress",
       icon: "globe",
+      image: "assets/web-ai-thumbnail.svg",
+      imageAlt: "Abstract browser window and connected nodes representing web development and AI learning",
       title: "Web Development & AI Applications",
       subtitle: "From my Open Source Full Stack Development with Agentic AI journey",
       description:

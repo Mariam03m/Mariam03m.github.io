@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Plant disease detection</title>
+  <desc id="desc">A stylized leaf and image scan representing a VGG16 plant disease classifier.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#082f2b"/>
+      <stop offset=".6" stop-color="#12634a"/>
+      <stop offset="1" stop-color="#80b746"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d8f46b"/>
+      <stop offset="1" stop-color="#35c78a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="34" fill="url(#bg)"/>
+  <circle cx="1030" cy="150" r="220" fill="#c6ef73" opacity=".12"/>
+  <circle cx="1060" cy="620" r="230" fill="#43d2a0" opacity=".12"/>
+  <rect x="76" y="76" width="346" height="48" rx="24" fill="#d8f46b" opacity=".15" stroke="#d8f46b" stroke-opacity=".5"/>
+  <text x="104" y="108" fill="#d8f46b" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="3">AI  •  COMPUTER VISION</text>
+  <text x="76" y="235" fill="#f3ffec" font-family="Arial, sans-serif" font-size="65" font-weight="800" letter-spacing="-2">PLANT DISEASE</text>
+  <text x="76" y="310" fill="#f3ffec" font-family="Arial, sans-serif" font-size="65" font-weight="800" letter-spacing="-2">DETECTION</text>
+  <text x="80" y="376" fill="#c3e6cf" font-family="Arial, sans-serif" font-size="29">Classify leaf images across 39 classes</text>
+  <g transform="translate(858 355) rotate(-17)">
+    <path d="M0 180C-34 40 56-149 249-205c25 169-45 337-249 385Z" fill="url(#leaf)"/>
+    <path d="M-2 176C66 79 135-25 236-189M52 99l-75-20m120-37-79-20m145-34-80-21M20 147l88-17m43-67 81-3" fill="none" stroke="#e9ffd0" stroke-width="9" stroke-linecap="round" opacity=".78"/>
+    <circle cx="163" cy="-107" r="18" fill="#e87558" opacity=".9"/>
+    <circle cx="96" cy="13" r="13" fill="#e87558" opacity=".86"/>
+    <circle cx="195" cy="25" r="11" fill="#e87558" opacity=".86"/>
+  </g>
+  <g transform="translate(76 450)">
+    <rect width="430" height="112" rx="24" fill="#f3ffec" opacity=".12" stroke="#e9ffd0" stroke-opacity=".5"/>
+    <circle cx="54" cy="56" r="24" fill="#d8f46b"/>
+    <path d="m43 56 8 8 16-18" fill="none" stroke="#104938" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="96" y="52" fill="#f3ffec" font-family="Arial, sans-serif" font-size="22" font-weight="700">FINE-TUNED VGG16</text>
+    <text x="96" y="82" fill="#c3e6cf" font-family="Arial, sans-serif" font-size="19">Streamlit image prediction</text>
+  </g>
+</svg>

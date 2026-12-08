@@ -197,6 +197,8 @@ img, svg { max-width: 100%; }
 .project-media { aspect-ratio: 16 / 9; margin: 0 0 1.15rem; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: #fff; }
 .project-media img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
 .project-card:hover .project-media img { transform: scale(1.025); }
+.sub-item-media { aspect-ratio: 16 / 9; margin: 0 0 .85rem; overflow: hidden; border-radius: 10px; background: var(--bg-alt); }
+.sub-item-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .project-card:not(.is-featured):nth-child(4n + 1) .project-top .icon-tile { color: #7c3aed; background: rgba(139, 92, 246, .14); }
 .project-card:not(.is-featured):nth-child(4n + 2) .project-top .icon-tile { color: #db2777; background: rgba(236, 72, 153, .13); }
 .project-card:not(.is-featured):nth-child(4n + 3) .project-top .icon-tile { color: #087e8b; background: rgba(32, 185, 213, .15); }

@@ -136,7 +136,8 @@
     items && items.length
       ? `<ul class="sub-items">${items
           .map(
-            (it) => `<li><div class="sub-top"><h4>${esc(it.title)}</h4>
+            (it) => `<li>${it.image ? `<figure class="sub-item-media"><img src="${esc(it.image)}" alt="${esc(it.imageAlt || it.title)}" loading="lazy" decoding="async" /></figure>` : ""}
+              <div class="sub-top"><h4>${esc(it.title)}</h4>
               <span class="sub-links">${it.github ? `<a href="${esc(it.github)}"${ext(it.github)} aria-label="${esc(it.title)} on GitHub">${icon("github")}</a>` : ""}${it.live ? `<a href="${esc(it.live)}"${ext(it.live)} aria-label="${esc(it.title)} live demo">${icon("external")}</a>` : ""}</span></div>
               <p>${esc(it.text)}</p>${it.tech ? chips(it.tech, "chips-xs") : ""}</li>`
           )
