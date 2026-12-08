@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">AI and machine learning project collection</title>
+  <desc id="desc">A glowing neural network illustration representing machine learning and computer vision.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#17142e"/>
+      <stop offset=".55" stop-color="#37235f"/>
+      <stop offset="1" stop-color="#174b60"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff77a8"/>
+      <stop offset=".52" stop-color="#a675ff"/>
+      <stop offset="1" stop-color="#54dce0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="34" fill="url(#bg)"/>
+  <circle cx="1040" cy="60" r="235" fill="#a675ff" opacity=".13"/>
+  <circle cx="1050" cy="640" r="220" fill="#54dce0" opacity=".1"/>
+  <rect x="76" y="72" width="370" height="48" rx="24" fill="#fff" opacity=".1" stroke="#fff" stroke-opacity=".18"/>
+  <text x="104" y="104" fill="#dbcaff" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="3">AI  •  MACHINE LEARNING</text>
+  <text x="76" y="237" fill="#fff" font-family="Arial, sans-serif" font-size="69" font-weight="800" letter-spacing="-2">MODELS INTO</text>
+  <text x="76" y="315" fill="#fff" font-family="Arial, sans-serif" font-size="69" font-weight="800" letter-spacing="-2">MEANINGFUL</text>
+  <text x="76" y="393" fill="#a9f1e7" font-family="Arial, sans-serif" font-size="69" font-weight="800" letter-spacing="-2">INSIGHTS</text>
+  <text x="82" y="455" fill="#c8bddf" font-family="Arial, sans-serif" font-size="27">Deep learning • Vision • Prediction</text>
+  <g fill="none" stroke="url(#node)" stroke-width="6" stroke-linecap="round" opacity=".8">
+    <path d="m730 178 165 82 135-93M730 178l125 245 175-163M895 260l135-93m-175 256 80-78m-95-163 95 241"/>
+    <path d="m855 423 175-78m0 0 100 104m-100-104 64-179"/>
+  </g>
+  <g fill="url(#node)" stroke="#fff" stroke-opacity=".45" stroke-width="3">
+    <circle cx="730" cy="178" r="28"/>
+    <circle cx="895" cy="260" r="34"/>
+    <circle cx="1030" cy="167" r="27"/>
+    <circle cx="855" cy="423" r="31"/>
+    <circle cx="1030" cy="345" r="38"/>
+    <circle cx="1130" cy="449" r="24"/>
+    <circle cx="1094" cy="166" r="18"/>
+  </g>
+  <g fill="#fff" opacity=".78">
+    <circle cx="730" cy="178" r="8"/>
+    <circle cx="895" cy="260" r="10"/>
+    <circle cx="1030" cy="167" r="8"/>
+    <circle cx="855" cy="423" r="9"/>
+    <circle cx="1030" cy="345" r="11"/>
+  </g>
+  <rect x="78" y="535" width="452" height="66" rx="33" fill="#fff" opacity=".1" stroke="#fff" stroke-opacity=".18"/>
+  <text x="112" y="577" fill="#e2d7ff" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="2">PYTHON  •  TENSORFLOW  •  VGG16</text>
+</svg>

@@ -183,8 +183,8 @@ window.SITE = {
       status: "Featured",
       icon: "shield",
       logo: "assets/injecto-logo.png",
-      image: "assets/injecto-iso26262-vmodel.png",
-      imageAlt: "ISO 26262 V-Model diagram showing the framework's role in automated verification",
+      image: "assets/injecto-thumbnail.svg",
+      imageAlt: "Creative diagram of fault injection testing across the AUTOSAR memory stack",
       title: "INJECTO",
       subtitle: "AUTOSAR Memory Stack Fault Injection · FreeRTOS Edition",
       description:
@@ -221,8 +221,8 @@ window.SITE = {
       status: "Game",
       icon: "target",
       logo: "assets/vatreena-logo.png",
-      image: "assets/vatreena-startscreen.png",
-      imageAlt: "Vatreena game start screen with its character and Enter to start prompt",
+      image: "assets/vatreena-game-thumbnail.svg",
+      imageAlt: "Colorful tote bags and targets representing Vatreena's color-matching arcade game",
       title: "Vatreena Color-Matching Game",
       subtitle: "Fast-paced arcade game · Python · Pygame",
       description:
@@ -239,6 +239,8 @@ window.SITE = {
       id: "ai-ml",
       status: "Growing collection",
       icon: "cpu",
+      image: "assets/ai-ml-thumbnail.svg",
+      imageAlt: "Neural network illustration representing the AI and machine learning project collection",
       title: "AI & Machine Learning Projects",
       subtitle: "Machine learning · Deep learning · Computer vision",
       description:
