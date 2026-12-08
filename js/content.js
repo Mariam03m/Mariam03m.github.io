@@ -204,7 +204,7 @@ window.SITE = {
       id: "vatreena",
       status: "Initiative",
       icon: "users",
-      image: "",
+      image: "assets/vatreena-initiative-thumbnail.svg",
       imageAlt: "Colorful artwork representing Vatreena's student arts, events, and workshops initiative",
       title: "Vatreena",
       subtitle: "Founder · Student creative initiative",
@@ -218,6 +218,7 @@ window.SITE = {
       ],
       tech: ["Leadership", "Business Development", "Team Coordination", "Event Organization"],
       github: "https://github.com/Mariam03m/Vatreena_game",
+      githubLabel: "Game on GitHub",
       items: [
         {
           title: "Color-Matching Game",
@@ -249,8 +250,8 @@ window.SITE = {
         },
       ],
     },
+    // Re-enable when at least one web/AI project is ready.
     /*
-    Re-enable when at least one project is ready
     {
       id: "web-ai",
       status: "In progress",
@@ -275,10 +276,10 @@ window.SITE = {
   education: [
     {
       icon: "graduation",
-      title: "Computer and Systems Engineering",
+      title: "B.Sc. Computer and Systems Engineering",
       org: "Assiut University",
-      text: "Engineering foundations in programming, data structures and algorithms, embedded systems and software engineering.",
-      // period: "", // TODO: add the real years
+      period: "2021–2026",
+      text: "Final Grade: Good. Academic focus included programming, data structures and algorithms, embedded systems, and software engineering.",
     },
   ],
   training: [

@@ -167,7 +167,7 @@
         <p class="project-desc">${esc(p.description)}</p>
         ${p.highlights ? `<ul class="ticks">${p.highlights.map((h) => `<li>${icon("check")}<span>${esc(h)}</span></li>`).join("")}</ul>` : ""}
         ${subItems(p.items)}
-        <div class="project-foot">${chips(p.tech, "chips-xs")}${!p.github && p.items && p.items.some((item) => item.github) ? "" : ghLink(p.github)}</div>
+        <div class="project-foot">${chips(p.tech, "chips-xs")}${!p.github && p.items && p.items.some((item) => item.github) ? "" : ghLink(p.github, p.githubLabel)}</div>
       </article>`
     )
     .join("");
