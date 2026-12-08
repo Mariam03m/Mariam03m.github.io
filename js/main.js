@@ -48,6 +48,10 @@
     `<ul class="chips ${cls || ""}">${(arr || []).map((t) => `<li>${esc(t)}</li>`).join("")}</ul>`;
   const btn = (c, kind) =>
     `<a class="btn btn-${kind}" href="${esc(c.href)}">${esc(c.label)}${kind === "primary" ? icon("arrow") : ""}</a>`;
+  const cvBtn = (kind) =>
+    typeof S.links.cv === "string" && S.links.cv.trim()
+      ? `<a class="btn btn-${kind}" href="${esc(S.links.cv.trim())}" download>Download CV</a>`
+      : "";
   const ext = (href) => (/^https?:/.test(href) ? ' target="_blank" rel="noopener noreferrer"' : "");
   const mail = S.links.email ? `mailto:${S.links.email}?subject=${encodeURIComponent("Project inquiry")}` : "#contact";
 
@@ -74,12 +78,15 @@
   $("heroName").textContent = S.name;
   $("hero-title").innerHTML = `${esc(S.hero.title)} <span class="grad">${esc(S.hero.titleAccent)}</span>`;
   $("heroIntro").textContent = S.hero.intro;
-  $("heroCtas").innerHTML = btn(S.hero.primaryCta, "primary") + btn(S.hero.secondaryCta, "ghost");
+  $("heroCtas").innerHTML = btn(S.hero.primaryCta, "primary") + btn(S.hero.secondaryCta, "ghost") + cvBtn("ghost");
   $("heroChips").innerHTML = S.hero.chips.map((c) => `<li>${esc(c)}</li>`).join("");
 
   /* ---------- About ---------- */
   $("about-title").textContent = S.about.heading;
   $("aboutCopy").innerHTML =
+    (S.about.photo
+      ? `<figure class="about-photo"><img src="${esc(S.about.photo)}" alt="${esc(S.about.photoAlt || `${S.name} profile photo`)}" loading="lazy" decoding="async" /></figure>`
+      : "") +
     S.about.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("") +
     `<h3 class="mini-title">${esc(S.about.goalsTitle)}</h3><p>${esc(S.about.goals)}</p>` +
     `<h3 class="mini-title">Interests</h3>${chips(S.about.interests, "chips-soft")}`;
@@ -136,7 +143,7 @@
     items && items.length
       ? `<ul class="sub-items">${items
           .map(
-            (it) => `<li>${it.image ? `<figure class="sub-item-media"><img src="${esc(it.image)}" alt="${esc(it.imageAlt || it.title)}" loading="lazy" decoding="async" /></figure>` : ""}
+            (it) => `<li>${it.image && it.imageAlt ? `<figure class="sub-item-media"><img src="${esc(it.image)}" alt="${esc(it.imageAlt)}" loading="lazy" decoding="async" /></figure>` : ""}
               <div class="sub-top"><h4>${esc(it.title)}</h4>
               <span class="sub-links">${it.github ? `<a href="${esc(it.github)}"${ext(it.github)} aria-label="${esc(it.title)} on GitHub">${icon("github")}</a>` : ""}${it.live ? `<a href="${esc(it.live)}"${ext(it.live)} aria-label="${esc(it.title)} live demo">${icon("external")}</a>` : ""}</span></div>
               <p>${esc(it.text)}</p>${it.tech ? chips(it.tech, "chips-xs") : ""}</li>`
@@ -149,6 +156,7 @@
   $("projectsGrid").innerHTML = S.projects
     .map(
       (p, i) => `<article class="card project-card ${p.featured ? "is-featured" : ""} reveal" id="project-${esc(p.id)}">
+        ${p.image && p.imageAlt ? `<figure class="project-media"><img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" loading="lazy" decoding="async" /></figure>` : ""}
         <div class="project-top">
           <span class="icon-tile ${p.featured ? "icon-tile-dark" : ""}">${p.logo ? `<img class="project-logo" src="${esc(p.logo)}" alt="" />` : icon(p.icon)}</span>
           <span class="status">${esc(p.status)}</span>
@@ -156,7 +164,6 @@
         <p class="project-index">Project ${String(i + 1).padStart(2, "0")}</p>
         <h3>${esc(p.title)}</h3>
         <p class="project-sub">${esc(p.subtitle)}</p>
-        ${p.image ? `<figure class="project-media"><img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.title)}" loading="lazy" decoding="async" /></figure>` : ""}
         <p class="project-desc">${esc(p.description)}</p>
         ${p.highlights ? `<ul class="ticks">${p.highlights.map((h) => `<li>${icon("check")}<span>${esc(h)}</span></li>`).join("")}</ul>` : ""}
         ${subItems(p.items)}
@@ -178,9 +185,10 @@
   $("contactText").textContent = S.contact.text;
   $("contactCtas").innerHTML =
     `<a class="btn btn-light" href="${esc(mail)}">${icon("mail")}${esc(S.contact.cta)}</a>` +
-    `<a class="btn btn-outline-light" href="${esc(S.links.upwork)}"${ext(S.links.upwork)}>${icon("briefcase")}Hire me on Upwork</a>`;
+    `<a class="btn btn-outline-light" href="${esc(S.links.upwork)}"${ext(S.links.upwork)}>${icon("briefcase")}Hire me on Upwork</a>` +
+    cvBtn("outline-light");
   const rows = [
-    { i: "mail", l: "Email", v: S.links.email, h: mail },
+    { i: "mail", l: "Email", v: "Email me", h: mail },
     { i: "linkedin", l: "LinkedIn", v: S.links.linkedin.replace(/^https?:\/\/(www\.)?/, ""), h: S.links.linkedin },
     { i: "github", l: "GitHub", v: S.links.github.replace(/^https?:\/\/(www\.)?/, ""), h: S.links.github },
     { i: "briefcase", l: "Upwork", v: "View my Upwork profile", h: S.links.upwork },

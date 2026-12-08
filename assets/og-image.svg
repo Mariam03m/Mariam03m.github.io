@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Mariam Mohamed Thabet — Software Engineer</title>
+  <desc id="description">Social preview graphic for Mariam Mohamed Thabet's software engineering portfolio.</desc>
+  <defs>
+    <linearGradient id="accent" x1="120" y1="500" x2="1050" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(500 0 0 340 1030 50)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6d4aff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#0a1128" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="#0a1128" d="M0 0h1200v630H0z"/>
+  <path fill="url(#glow)" d="M0 0h1200v630H0z"/>
+  <circle cx="1050" cy="116" r="215" fill="none" stroke="url(#accent)" stroke-opacity=".28" stroke-width="2"/>
+  <circle cx="1050" cy="116" r="165" fill="none" stroke="url(#accent)" stroke-opacity=".2" stroke-width="2"/>
+  <path d="M88 434h1024" stroke="url(#accent)" stroke-linecap="round" stroke-width="5"/>
+  <rect x="88" y="433" width="168" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="88" y="267" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">Mariam Mohamed Thabet</text>
+  <text x="92" y="352" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="500">Software Engineer · Python · AI &amp; Machine Learning</text>
+  <text x="92" y="520" fill="#aeb8de" font-family="Inter, Arial, sans-serif" font-size="20" letter-spacing="3">PORTFOLIO</text>
+</svg>

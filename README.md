@@ -35,14 +35,15 @@ mariam-portfolio/
 
 Search the file for `TODO`, then replace:
 
-1. **Links**: email, LinkedIn, GitHub, and your **Upwork profile URL** (`links` block). These feed the nav, hero and contact section.
-2. **GitHub links**: set `github: "https://github.com/..."` on each project. Leave `""` to show a "Repository coming soon" tag.
-3. **Add projects** to the *AI & Machine Learning* and *Web Development & AI Applications* cards by filling their `items: []` array. Uncomment the example line and edit it. Each item can have `title`, `text`, `tech`, `github` and `live`.
+1. **Links**: email, LinkedIn, GitHub, and your **Upwork profile URL** (`links` block). Set `links.cv` to a file path to show optional Download CV buttons in the hero and contact sections.
+2. **Project links and images**: set `github: "https://github.com/..."` on each project. Leave `""` to show a "Repository coming soon" tag. Optional project and item images require both `image` and `imageAlt`.
+3. **Add project items** by filling an existing collection's `items: []` array. Each item can have `title`, `text`, `tech`, `github`, `live`, `image` and `imageAlt`.
 4. **Certificates**: add entries to `training` (example is commented in the file).
-5. **Education dates**: uncomment `period` under your degree if you want to show years.
-6. **Colors / fonts**: edit the variables at the top of `css/styles.css`.
+5. **Education dates**: add a `period` to your education entry when the years are confirmed.
+6. **Profile photo**: set `about.photo` and `about.photoAlt` to show the optional About image.
+7. **Colors / fonts**: edit the variables at the top of `css/styles.css`.
 
-Then update the SEO bits in `index.html` `<head>`: the `canonical` and `og:url` URLs (`https://your-domain.example/`) once you know where the site will live. Optionally add an `og:image` (1200×630) for nicer link previews.
+Then update the SEO bits in `index.html` `<head>`: the `canonical` and `og:url` URLs (`https://your-domain.example/`) once you know where the site will live. Export `assets/og-image.svg` to `assets/og-image.png` at 1200×630 for the social preview; LinkedIn does not render SVG images.
 
 ## Publish with GitHub Pages
 

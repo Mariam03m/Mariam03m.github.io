@@ -14,7 +14,8 @@ window.SITE = {
     email: "mariam.mohamed.thabet03@gmail.com",
     linkedin: "https://www.linkedin.com/in/mariam-thabet-482423247",
     github: "https://github.com/Mariam03m",
-    upwork: "https://www.upwork.com/freelancers/~015df8655550544440?mp_source=share",
+    upwork: "https://www.upwork.com/freelancers/~015df8655550544440",
+    cv: "", // TODO: add assets/Mariam-Thabet-CV.pdf and set this URL
   },
 
   /* ---------- Hero ---------- */
@@ -31,6 +32,8 @@ window.SITE = {
 
   /* ---------- About ---------- */
   about: {
+    photo: "", // TODO: add a profile photo path
+    photoAlt: "", // TODO: add concise alt text when a photo is added
     heading: "Engineering mindset, business understanding",
     paragraphs: [
       "I'm a Computer and Systems Engineering graduate from Assiut University and a software engineer who enjoys building practical, scalable solutions. My foundation is in programming, data structures and algorithms, embedded systems and software testing.",
@@ -183,7 +186,7 @@ window.SITE = {
       status: "Featured",
       icon: "shield",
       logo: "assets/injecto-logo.png",
-      image: "assets/injecto-thumbnail.svg",
+      image: "",
       imageAlt: "Creative diagram of fault injection testing across the AUTOSAR memory stack",
       title: "INJECTO",
       subtitle: "AUTOSAR Memory Stack Fault Injection · FreeRTOS Edition",
@@ -201,7 +204,7 @@ window.SITE = {
       id: "vatreena",
       status: "Initiative",
       icon: "users",
-      image: "assets/vatreena-initiative-thumbnail.svg",
+      image: "",
       imageAlt: "Colorful artwork representing Vatreena's student arts, events, and workshops initiative",
       title: "Vatreena",
       subtitle: "Founder · Student creative initiative",
@@ -214,32 +217,20 @@ window.SITE = {
         "Digital platform vision",
       ],
       tech: ["Leadership", "Business Development", "Team Coordination", "Event Organization"],
-      github: "", // optional
-    },
-    {
-      id: "vatreena-game",
-      status: "Game",
-      icon: "target",
-      logo: "assets/vatreena-logo.png",
-      image: "assets/vatreena-game-thumbnail.svg",
-      imageAlt: "Colorful tote bags and targets representing Vatreena's color-matching arcade game",
-      title: "Vatreena Color-Matching Game",
-      subtitle: "Fast-paced arcade game · Python · Pygame",
-      description:
-        "A reflex-based arcade game where players select a color and shoot matching tote bags before time runs out. The pace increases as the round progresses, and the game saves high scores automatically.",
-      highlights: [
-        "Match shot colors to tote bags to score points",
-        "Avoid plastic enemies and manage limited lives",
-        "Use arrow keys and space bar to control gameplay",
-      ],
-      tech: ["Python", "Pygame"],
       github: "https://github.com/Mariam03m/Vatreena_game",
+      items: [
+        {
+          title: "Color-Matching Game",
+          text: "A fast-paced arcade game where players shoot tote bags using the selected color before time runs out. Game speed increases as the round progresses, and high scores are saved automatically.",
+          tech: ["Python", "Pygame"],
+        },
+      ],
     },
     {
       id: "ai-ml",
       status: "Growing collection",
       icon: "cpu",
-      image: "assets/ai-ml-thumbnail.svg",
+      image: "",
       imageAlt: "Neural network illustration representing the AI and machine learning project collection",
       title: "AI & Machine Learning Projects",
       subtitle: "Machine learning · Deep learning · Computer vision",
@@ -250,19 +241,21 @@ window.SITE = {
       items: [
         {
           title: "Plant Disease Detection",
-          text: "A Streamlit web app that classifies plant leaf images into 39 disease classes using a fine-tuned VGG16 model.",
-          tech: ["Python", "TensorFlow", "VGG16", "Streamlit"],
+          text: "A Streamlit app that classifies plant leaf images into 39 disease classes with a fine-tuned, ImageNet-pretrained VGG16 model. It uses the Plant Leaves Dataset for Plant Disease Prediction from Kaggle.",
+          tech: ["Python", "TensorFlow", "VGG16", "Streamlit", "Pillow", "NumPy", "Pandas", "Altair"],
           github: "https://github.com/Mariam03m/plant_Disease_detection",
           image: "assets/plant-disease-thumbnail.svg",
           imageAlt: "Illustrated plant leaf with a disease detection scan",
         },
       ],
     },
+    /*
+    Re-enable when at least one project is ready
     {
       id: "web-ai",
       status: "In progress",
       icon: "globe",
-      image: "assets/web-ai-thumbnail.svg",
+      image: "",
       imageAlt: "Abstract browser window and connected nodes representing web development and AI learning",
       title: "Web Development & AI Applications",
       subtitle: "From my Open Source Full Stack Development with Agentic AI journey",
@@ -275,6 +268,7 @@ window.SITE = {
         // { title: "Project name", text: "What it does and what you learned.", tech: ["JavaScript", "LLM"], github: "https://github.com/...", live: "https://..." },
       ],
     },
+    */
   ],
 
   /* ---------- Education & training ---------- */
@@ -284,7 +278,7 @@ window.SITE = {
       title: "Computer and Systems Engineering",
       org: "Assiut University",
       text: "Engineering foundations in programming, data structures and algorithms, embedded systems and software engineering.",
-      // period: "2019 – 2024", // TODO: optional, add real dates
+      // period: "", // TODO: add the real years
     },
   ],
   training: [
